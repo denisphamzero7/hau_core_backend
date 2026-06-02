@@ -15,7 +15,7 @@ class PermissionResource extends JsonResource
             'guard_name' => $this->guard_name,
             'description' => $this->description,
             'sort_order' => $this->sort_order,
-            'parent_id' => $this->parent_id,
+            'ppaarent_id' => $this->parent_id,
             'parent' => $this->whenLoaded('parent', fn () => $this->parent ? [
                 'id' => $this->parent->id,
                 'name' => $this->parent->name,
